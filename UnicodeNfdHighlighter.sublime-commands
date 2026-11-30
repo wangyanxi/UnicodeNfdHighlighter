@@ -1,10 +1,10 @@
 [
     {
         "caption": "UnicodeNfdHighlighter: Check File",
-        "command": "check_file"
+        "command": "unicode_nfd_highlighter_check_file"
     },
     {
         "caption": "UnicodeNfdHighlighter: Convert to NFC",
-        "command": "convert_to_nfc",
+        "command": "unicode_nfd_highlighter_convert_to_nfc",
     }
 ]

@@ -224,9 +224,9 @@ def show_toast(view: sublime.View, message: str) -> None:
     sublime.set_timeout(lambda: view.hide_popup(), 5 * 1000)
 
 
-class CheckFileCommand(sublime_plugin.TextCommand):
+class UnicodeNfdHighlighterCheckFileCommand(sublime_plugin.TextCommand):
     def run(self, edit: sublime.Edit) -> None:
-        logger.info("Running CheckFileCommand")
+        logger.info("Running UnicodeNfdHighlighterCheckFileCommand")
 
         view = self.view
         if view.size() > MAX_FILE_SIZE:
@@ -249,9 +249,9 @@ class CheckFileCommand(sublime_plugin.TextCommand):
             show_toast(view, "No NFD text found.")
 
 
-class ConvertToNFCCommand(sublime_plugin.TextCommand):
+class UnicodeNfdHighlighterConvertToNFCCommand(sublime_plugin.TextCommand):
     def run(self, edit: sublime.Edit) -> None:
-        logger.info("Running ConvertToNFCCommand")
+        logger.info("Running UnicodeNfdHighlighterConvertToNFCCommand")
 
         view = self.view
         full_region = sublime.Region(0, view.size())
