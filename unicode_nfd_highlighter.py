@@ -6,7 +6,7 @@ import sublime
 import sublime_plugin
 
 logger = logging.getLogger("UnicodeNfdHighlighter")
-logger.setLevel(logging.INFO)
+logger.setLevel(logging.WARNING)
 
 if not logger.handlers:
     handler = logging.StreamHandler(sys.stdout)
