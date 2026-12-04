@@ -9,7 +9,7 @@ Requires Sublime Text 4, build 4205 or later.
 
 ## Install
 
-TODO
+You can install it through Package Control: https://packagecontrol.io/packages/Unicode%20NFD%20Highlighter
 
 ## Additional Commands
 
